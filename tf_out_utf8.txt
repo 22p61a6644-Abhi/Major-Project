@@ -1,0 +1,114 @@
+﻿py : Traceback (most 
+recent call last):
+At line:1 char:1
++ py -c "import 
+tensorflow as tf" > 
+tf_out.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File "C:\Users\HP\App
+Data\Local\Programs\Pyt
+hon\Python313\Lib\site-
+packages\tensorflow\pyt
+hon\pywrap_tensorflow.p
+y", line 73, in 
+<module>
+    from tensorflow.pyt
+hon._pywrap_tensorflow_
+internal import *
+ImportError: DLL load 
+failed while importing 
+_pywrap_tensorflow_inte
+rnal: A dynamic link 
+library (DLL) 
+initialization routine 
+failed.
+
+During handling of the 
+above exception, 
+another exception 
+occurred:
+
+Traceback (most recent 
+call last):
+  File "<string>", 
+line 1, in <module>
+    import tensorflow 
+as tf
+  File "C:\Users\HP\App
+Data\Local\Programs\Pyt
+hon\Python313\Lib\site-
+packages\tensorflow\__i
+nit__.py", line 40, in 
+<module>
+    from 
+tensorflow.python 
+import 
+pywrap_tensorflow as 
+_pywrap_tensorflow  # 
+pylint: 
+disable=unused-import
+    ^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^
+^^^^
+  File "C:\Users\HP\App
+Data\Local\Programs\Pyt
+hon\Python313\Lib\site-
+packages\tensorflow\pyt
+hon\pywrap_tensorflow.p
+y", line 88, in 
+<module>
+    raise ImportError(
+    ...<6 lines>...
+        f'and include 
+the entire stack trace 
+above this error 
+message.')
+ImportError: Traceback 
+(most recent call 
+last):
+  File "C:\Users\HP\App
+Data\Local\Programs\Pyt
+hon\Python313\Lib\site-
+packages\tensorflow\pyt
+hon\pywrap_tensorflow.p
+y", line 73, in 
+<module>
+    from tensorflow.pyt
+hon._pywrap_tensorflow_
+internal import *
+ImportError: DLL load 
+failed while importing 
+_pywrap_tensorflow_inte
+rnal: A dynamic link 
+library (DLL) 
+initialization routine 
+failed.
+
+
+Failed to load the 
+native TensorFlow 
+runtime.
+See https://www.tensorf
+low.org/install/errors 
+for some common causes 
+and solutions.
+If you need help, 
+create an issue at http
+s://github.com/tensorfl
+ow/tensorflow/issues 
+and include the entire 
+stack trace above this 
+error message.
